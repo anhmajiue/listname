@@ -1,0 +1,14 @@
+D:\Test\listname\listname\bin\Debug\net8.0\listname.exe
+D:\Test\listname\listname\bin\Debug\net8.0\listname.deps.json
+D:\Test\listname\listname\bin\Debug\net8.0\listname.runtimeconfig.json
+D:\Test\listname\listname\bin\Debug\net8.0\listname.dll
+D:\Test\listname\listname\bin\Debug\net8.0\listname.pdb
+D:\Test\listname\listname\obj\Debug\net8.0\listname.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\listname\listname\obj\Debug\net8.0\listname.AssemblyInfoInputs.cache
+D:\Test\listname\listname\obj\Debug\net8.0\listname.AssemblyInfo.cs
+D:\Test\listname\listname\obj\Debug\net8.0\listname.csproj.CoreCompileInputs.cache
+D:\Test\listname\listname\obj\Debug\net8.0\listname.dll
+D:\Test\listname\listname\obj\Debug\net8.0\refint\listname.dll
+D:\Test\listname\listname\obj\Debug\net8.0\listname.pdb
+D:\Test\listname\listname\obj\Debug\net8.0\listname.genruntimeconfig.cache
+D:\Test\listname\listname\obj\Debug\net8.0\ref\listname.dll
